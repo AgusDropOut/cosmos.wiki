@@ -1,9 +1,9 @@
 # Welcome to the Cosmos Engine
 
 <p align="center">
-  <img src="link_to_your_cropped_image.png" width="600" alt="The Cosmos Node Palette">
+  <img src="https://github.com/user-attachments/assets/b43a314e-a936-4bab-ac26-0be4d2813d44" width="800" alt="The Cosmos Editor">
   <br>
-<img width="2508" height="1302" alt="cosmos_hero" src="https://github.com/user-attachments/assets/26487272-e9f4-45e8-ba8c-ceb1441c0ff4" />
+  <em><i>The Cosmos Node Editor and Live Preview</i></em>
 </p>
 
 
