@@ -1,5 +1,12 @@
 # Welcome to the Cosmos Engine
 
+<p align="center">
+  <img src="link_to_your_cropped_image.png" width="600" alt="The Cosmos Node Palette">
+  <br>
+<img width="2508" height="1302" alt="cosmos_hero" src="https://github.com/user-attachments/assets/26487272-e9f4-45e8-ba8c-ceb1441c0ff4" />
+</p>
+
+
 **Cosmos** is a high-performance rendering engine and developer API for Minecraft. 
 
 Built from the ground up to solve the limitations of standard Minecraft entity rendering, Cosmos provides developers and visual artists with an industry-standard, data-driven pipeline for creating complex visual effects, geometric trails, volumetric beams, combined geometry shapes, screen and space distortions, and much more coming in the future.
