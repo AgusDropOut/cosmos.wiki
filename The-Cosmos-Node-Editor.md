@@ -37,6 +37,13 @@ The infinite grid on the left side of the screen where you place and connect you
 *Note: These and other shortcuts can be changed in the IDE config menu.*
 
 ### The Live Preview
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b6378832-315a-4169-853f-f8c940a175c0" width="800" alt="Cosmos live preview">
+  <br>
+  <em><i>The Cosmos Node Editor and Live Preview</i></em>
+</p>
+
 Taking up the right side of the screen is the real-time preview viewport. As you connect nodes, adjust sliders, or change colors, this window instantly updates to show you exactly how your material, beam, or trail will look in-game. 
 
 ### The Node Palette
