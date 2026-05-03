@@ -87,7 +87,7 @@ Unlike text programming, you can tweak values on the fly. Nodes feature inline s
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/417ae0a1-9129-4a05-ad21-35a136c63739" width="800" alt="Cosmos Config">
+  <img src="https://github.com/user-attachments/assets/417ae0a1-9129-4a05-ad21-35a136c63739" width="200" alt="Cosmos Config">
   <br>
   <em><i>Cosmos Config</i></em>
 </p>
@@ -98,7 +98,7 @@ Accessed via the top navigation bar, this menu allows you to define the metadata
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a3b3c5b7-1b96-40b3-8c7a-b883ab2ab262" width="800" alt="Cosmos Exposed Parameter">
+  <img src="https://github.com/user-attachments/assets/a3b3c5b7-1b96-40b3-8c7a-b883ab2ab262" width="200" alt="Cosmos Exposed Parameter">
   <br>
   <em><i>Cosmos Exposed Parameter</i></em>
 </p>
