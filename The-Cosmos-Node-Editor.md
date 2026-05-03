@@ -108,6 +108,15 @@ Accessed via the top navigation bar, this menu allows you to define the metadata
 
 ## Compiling and Exporting
 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a999213d-5ee8-4f53-b224-ab6de4abc9c9" width="800" alt="Cosmos Exposed Parameter">
+  <br>
+  <em><i>Cosmos Exposed Parameter</i></em>
+</p>
+
+
+
 Once your node graph is complete and securely attached to the Master Endpoint, you are ready to export. 
 
 Click the green **Export to Minecraft** button at the top of the screen. The Cosmos IDE features a specialized compiler that translates your visual graph into an optimized, game-ready `.zip` archive. 
