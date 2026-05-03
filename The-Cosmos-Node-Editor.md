@@ -96,9 +96,8 @@ Accessed via the top navigation bar, this menu allows you to define the metadata
 *   **Namespace & Project Name:** This dictates the names of the files Cosmos will generate (e.g., `bloodyhell:fire_trail`).
 
 
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a3b3c5b7-1b96-40b3-8c7a-b883ab2ab262" width="200" alt="Cosmos Exposed Parameter">
+  <img src="https://github.com/user-attachments/assets/3b57121b-f389-41f8-b8e4-9cd485720e18" width="200" alt="Cosmos Exposed Parameter">
   <br>
   <em><i>Cosmos Exposed Parameter</i></em>
 </p>
