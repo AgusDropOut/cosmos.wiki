@@ -98,16 +98,20 @@ Materials define the OpenGL render state and link to the compiled shader files.
 
 **Example Export:**
 ```json
-{ 
-    "namespace": "cosmos", 
-    "id": "fire", 
-    "type": "cosmos:material", 
-    "config": { 
-        "render_state": { 
-            "transparency": "OPAQUE", 
-            "depth_test": "LEQUAL" 
-        } 
-    } 
+{
+    "namespace": "cosmos",
+    "id": "fire_trail",
+    "type": "cosmos:material",
+    "config": {
+        "exposed_parameters": {},
+        "render_state": {
+            "blend_mode": "TRANSLUCENT",
+            "cull_mode": "NONE",
+            "depth_test": "ALWAYS",
+            "depth_write": true,
+            "alpha_cutoff": 0.15
+        }
+    }
 }
 ```
 
@@ -115,8 +119,12 @@ Materials define the OpenGL render state and link to the compiled shader files.
 
 | Property | Type | Description |
 | :--- | :--- | :--- |
-| `transparency` | String | Dictates how the material blends with the background. Options include `OPAQUE`, `TRANSLUCENT`, or `ADDITIVE`. |
-| `depth_test` | String | OpenGL depth testing rule. `LEQUAL` (Less or Equal) ensures the material renders correctly behind closer objects. |
+| `exposed_parameters` | Object | A map of custom uniforms exposed in the Cosmos Node Editor (e.g., `{"my_color": "vec3"}`). Your Java code can dynamically update these per-instance. |
+| `blend_mode` | String | Dictates how the material blends with the background. Options include `OPAQUE`, `TRANSLUCENT`, `ADDITIVE`, and `MULTIPLY`. |
+| `cull_mode` | String | Determines which faces of the geometry are rendered. `BACK` is standard. `NONE` makes the geometry double-sided (essential for flat 2D trails or planes). |
+| `depth_test` | String | OpenGL depth testing rule. `LEQUAL` (Less or Equal) ensures the material renders correctly behind closer objects. `ALWAYS` forces the material to render on top of everything, seeing through walls. |
+| `depth_write` | Boolean | Determines if the material writes to the GPU's Z-Buffer. Typically set to `false` for glowing `ADDITIVE` or `TRANSLUCENT` effects to prevent invisible "forcefields" from causing depth-sorting glitches. |
+| `alpha_cutoff` | Float | The threshold for Alpha Testing (discarding pixels). If set above `0.0`, any pixel with an alpha below this value is completely killed in the Fragment Shader. Perfect for rendering crisp, intersecting pixel-art geometry without depth issues. |
 
 *(Note: If you exposed custom parameters in the IDE, they will appear here under an `exposed_parameters` block).*
 
