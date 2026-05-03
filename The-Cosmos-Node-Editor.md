@@ -84,8 +84,25 @@ Accessed by clicking **Add Node** in the top navigation bar, the Palette contain
 Unlike text programming, you can tweak values on the fly. Nodes feature inline sliders, color selectors, and text placeholders for you to change and play with directly on the canvas. 
 
 ### Context Settings & Config
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/417ae0a1-9129-4a05-ad21-35a136c63739" width="800" alt="Cosmos Config">
+  <br>
+  <em><i>Cosmos Config</i></em>
+</p>
+
 Accessed via the top navigation bar, this menu allows you to define the metadata for your project.
 *   **Namespace & Project Name:** This dictates the names of the files Cosmos will generate (e.g., `bloodyhell:fire_trail`).
+
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a3b3c5b7-1b96-40b3-8c7a-b883ab2ab262" width="800" alt="Cosmos Exposed Parameter">
+  <br>
+  <em><i>Cosmos Exposed Parameter</i></em>
+</p>
+
 *   **Exposed Parameters (Uniforms):** If you want to change a value from Java later (like changing a trail's color based on team affiliation), you define an Exposed Parameter here. It will appear as an input node in your canvas.
 
 ---
