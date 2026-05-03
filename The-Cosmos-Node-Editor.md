@@ -25,6 +25,13 @@ You do not just open a generic file in Cosmos; you work within a specific **Cont
 *   **Trail Context:** Used for defining the history segments, spline interpolation, and width curves of a moving ribbon trail.
 
 ### 2. Nodes and Data Flow
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c051054a-8ee7-4616-9704-318147ee51c1" width="800" alt="Cosmos data flow">
+  <br>
+  <em><i> Cosmos Data Flow</i></em>
+</p>
+
 Cosmos uses a left-to-right data flow. You generate data on the left (e.g., pulling the current `Time` or a `UV Coordinate`), modify it in the middle using Math or Logic nodes (e.g., `Sine`, `Multiply`), and plug it into a final output on the right.
 *   **Ports:** Nodes have input ports (left side) and output ports (right side). 
 *   **Types:** You can only connect compatible data types. For example, you cannot directly plug a single number (`float`) into a color port (`vec4`) without converting it first.
