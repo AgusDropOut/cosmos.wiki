@@ -27,13 +27,13 @@ The Cosmos ecosystem is split into two distinct parts: **Designing** the effects
 ### 1. Designing Visuals (Cosmos Engine & Metadata)
 This section is for creating your visual blueprints. Using the Cosmos Node Editor, you can design complex visual contexts and export them. Similar to the shader graphs in tools like Blender or Unity, you can visually build custom materials and let Cosmos automatically handle the strict formalities of writing the underlying GLSL (`.fsh` and `.vsh`) code. 
 
-It is important to note that the files Cosmos exports (`.mat`, `.beam`, `.trail`, etc.) act as strict metadata. Their sole purpose is to be parsed and dynamically rendered by the API in-game.
-*   [Understanding the Exported Metadata](Link-Here)
-*   [The Material System & Shaders](Link-Here)
-*   [Visual Effects & Contexts Overview](Link-Here)
-*   [Understanding the Exported Metadata](Link-Here)
-*   [The Material System & Shaders](Link-Here)
-*   [Visual Effects & Contexts Overview](Link-Here)
+It is important to note that the files Cosmos exports (.mat, .beam, .trail, etc.) act as strict metadata. Their sole purpose is to be parsed and dynamically rendered by the API in-game.
+
+    [TODO: Understanding the Exported Metadata](https://www.google.com/search?q=%23todo)
+
+    [TODO: The Material System & Shaders](https://www.google.com/search?q=%23todo)
+
+    [TODO: Visual Effects & Contexts Overview](https://www.google.com/search?q=%23todo)
 
 ### 2. Implementation (The `cosmos-api` Repository)
 Once your metadata is generated, you need to bring it into the game. This section is for Java developers looking to integrate Cosmos rendering into custom entities, projectiles, or weapons. You will use our fluent API on Forge (and eventually NeoForge and Fabric) to link your exported metadata to your game objects with minimal code.
