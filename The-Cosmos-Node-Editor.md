@@ -64,6 +64,13 @@ The infinite grid on the left side of the screen where you place and connect you
 Taking up the right side of the screen is the real-time preview viewport. As you connect nodes, adjust sliders, or change colors, this window instantly updates to show you exactly how your material, beam, or trail will look in-game. 
 
 ### The Node Palette
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7724b5cc-2fb6-43a7-b88d-16127b46b276" width="800" height="800" alt="Cosmos Node Palette">
+  <br>
+  <em><i>Cosmos Node Palette</i></em>
+</p>
+
 Accessed by clicking **Add Node** in the top navigation bar, the Palette contains every node available for your current Context. Selecting a node adds it directly to the canvas.
 
 ### Node Controls & Properties
