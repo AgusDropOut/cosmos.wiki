@@ -9,6 +9,16 @@ If you have ever used the Shader Editor in Blender, Unity's Shader Graph, or Unr
 Before diving into the interface, it is important to understand the three core concepts that drive the Cosmos IDE:
 
 ### 1. Contexts
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/01bcb51e-95a4-48f7-96f9-ef1f23b6f466" width="800" alt="Cosmos constexts">
+  <br>
+  <em><i> Cosmos Contexts</i></em>
+</p>
+
+
+
+
 You do not just open a generic file in Cosmos; you work within a specific **Context**. A Context defines what you are building and restricts the available tools to ensure your final export is valid.
 *   **Material Context:** Used for building custom GLSL shaders and defining how light and textures interact with a surface.
 *   **Beam Context:** Used for defining the geometry, radius, and mathematical offsets of a volumetric beam.
@@ -41,7 +51,7 @@ The infinite grid on the left side of the screen where you place and connect you
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b6378832-315a-4169-853f-f8c940a175c0" width="800" alt="Cosmos live preview">
   <br>
-  <em><i>The Cosmos Node Editor and Live Preview</i></em>
+  <em><i>Cosmos live preview</i></em>
 </p>
 
 Taking up the right side of the screen is the real-time preview viewport. As you connect nodes, adjust sliders, or change colors, this window instantly updates to show you exactly how your material, beam, or trail will look in-game. 
