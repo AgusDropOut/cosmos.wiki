@@ -37,7 +37,7 @@ Cosmos uses a left-to-right data flow. You generate data on the left (e.g., pull
 *   **Types:** You can only connect compatible data types. For example, you cannot directly plug a single number (`float`) into a color port (`vec4`) without converting it first.
 
 ### 3. The Master Endpoint
-Every Context requires a Master Endpoint node. This is the final destination for all your logic. For example, in a Trail Context, the `Trail Endpoint` node has inputs for `width` and `orbit_offset`. Whatever logic you plug into these ports dictates how the trail behaves in-game.
+Every Context requires a Master Endpoint node. This is the final destination for all your logic. For example, in a Beam Context, the `Beam System Output` node has inputs for `Base Radius` and `offset X/Y/Z`. Whatever logic you plug into these ports dictates how the beam behaves in-game.
 
 ---
 
