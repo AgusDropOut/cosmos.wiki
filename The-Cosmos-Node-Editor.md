@@ -74,6 +74,13 @@ Taking up the right side of the screen is the real-time preview viewport. As you
 Accessed by clicking **Add Node** in the top navigation bar, the Palette contains every node available for your current Context. Selecting a node adds it directly to the canvas.
 
 ### Node Controls & Properties
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a322f891-dc13-47df-bde5-d0052b6b0d33" width="800" alt="Cosmos Node Control">
+  <br>
+  <em><i>Cosmos Node Control</i></em>
+</p>
+
 Unlike text programming, you can tweak values on the fly. Nodes feature inline sliders, color selectors, and text placeholders for you to change and play with directly on the canvas. 
 
 ### Context Settings & Config
