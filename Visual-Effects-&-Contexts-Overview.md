@@ -59,11 +59,10 @@ The Trail Context calculates the physical 3D ribbon that follows an entity or pr
 ### 3. The Beam Context
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/afcb3575-39cb-47c1-a708-814dee1a2cb5" width="800" alt="Trail Context">
+  <img src="https://github.com/user-attachments/assets/a30b495f-c4bf-43fb-86d7-a6f174b51257" width="800" alt="Beam Context">
   <br>
-  <em><i>Trail Context</i></em>
+  <em><i>Beam Context</i></em>
 </p>
-
 
 The Beam Context calculates a continuous, volumetric 3D cylinder stretching directly from a starting point (like a player's hand) to an endpoint (like a target block). 
 
