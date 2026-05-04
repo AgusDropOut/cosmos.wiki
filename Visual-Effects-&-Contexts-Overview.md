@@ -14,10 +14,11 @@ In traditional Minecraft modding, generating a shape and coloring it are deeply 
 
 Because of this split, **Geometry Contexts do not know what color is**, and **Material Contexts do not know what shape they are being drawn on**. 
 
+
 ### 1. The Material Context
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/1005ae70-533f-434c-b746-df1ff00cb375" width="800" alt="Material Context">
+  <img src="https://github.com/user-attachments/assets/b365907e-2aff-417e-82d3-6499c1f1557f" width="800" alt="Material Context">
   <br>
   <em><i>Material Context</i></em>
 </p>
