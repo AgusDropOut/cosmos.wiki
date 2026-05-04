@@ -1,4 +1,4 @@
-# Visual Effects & Contexts Overview
+
 
 Welcome to the Cosmos Engine! This guide covers the core concepts of the node editor's Context system.
 
