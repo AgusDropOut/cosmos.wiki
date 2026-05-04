@@ -18,7 +18,7 @@ Because of this split, **Geometry Contexts do not know what color is**, and **Ma
 ### 1. The Material Context
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b365907e-2aff-417e-82d3-6499c1f1557f" width="800" alt="Material Context">
+  <img src="https://github.com/user-attachments/assets/115fb5b6-3cec-4382-93b1-216cf71b4511" width="800" alt="Material Context">
   <br>
   <em><i>Material Context</i></em>
 </p>
