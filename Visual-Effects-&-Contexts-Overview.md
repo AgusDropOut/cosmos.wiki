@@ -15,6 +15,13 @@ In traditional Minecraft modding, generating a shape and coloring it are deeply 
 Because of this split, **Geometry Contexts do not know what color is**, and **Material Contexts do not know what shape they are being drawn on**. 
 
 ### 1. The Material Context
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1005ae70-533f-434c-b746-df1ff00cb375" width="800" alt="Material Context">
+  <br>
+  <em><i>Material Context</i></em>
+</p>
+
 The Material Context is the heart of your visual effect. It is responsible for generating the actual GLSL shader code that runs on the GPU.
 
 *   **Primary Nodes:** `OUTPUT_FRAG` (for pixel colors/alpha) and `OUTPUT_VERT` (for vertex displacement/scaling).
