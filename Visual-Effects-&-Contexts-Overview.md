@@ -38,6 +38,13 @@ The Material Context also controls the OpenGL Render State. These settings dicta
 *   **Alpha Cutoff:** Discards pixels below this transparency threshold, perfect for crisp, intersecting pixel-art without depth-sorting issues.
 
 ### 2. The Trail Context
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/afcb3575-39cb-47c1-a708-814dee1a2cb5" width="800" alt="Trail Context">
+  <br>
+  <em><i>Trail Context</i></em>
+</p>
+
 The Trail Context calculates the physical 3D ribbon that follows an entity or projectile through the world. It is evaluated purely via math, which is then translated into Java code.
 
 *   **Primary Node:** `TRAIL_ENDPOINT`.
