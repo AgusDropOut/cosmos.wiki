@@ -57,6 +57,14 @@ The Trail Context calculates the physical 3D ribbon that follows an entity or pr
 *   **Segments:** The resolution of the trail. Determines how many historical points the trail remembers. Higher values (e.g., 50) create very long, smooth trails but require slightly more memory. Lower values (e.g., 10) are great for short, fast swings.
 
 ### 3. The Beam Context
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/afcb3575-39cb-47c1-a708-814dee1a2cb5" width="800" alt="Trail Context">
+  <br>
+  <em><i>Trail Context</i></em>
+</p>
+
+
 The Beam Context calculates a continuous, volumetric 3D cylinder stretching directly from a starting point (like a player's hand) to an endpoint (like a target block). 
 
 *   **Primary Node:** `BEAM_ENDPOINT`.
