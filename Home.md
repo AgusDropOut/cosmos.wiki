@@ -29,11 +29,9 @@ This section is for creating your visual blueprints. Using the Cosmos Node Edito
 
 It is important to note that the files Cosmos exports (.mat, .beam, .trail, etc.) act as strict metadata. Their sole purpose is to be parsed and dynamically rendered by the API in-game.
 
-    [TODO: Understanding the Exported Metadata](https://www.google.com/search?q=%23todo)
+* * [Understanding the Exported Metadata](https://github.com/AgusDropOut/cosmos/wiki/Understanding-the-Exported-Metadata)
 
-    [TODO: The Material System & Shaders](https://www.google.com/search?q=%23todo)
-
-    [TODO: Visual Effects & Contexts Overview](https://www.google.com/search?q=%23todo)
+* * [Visual Effects & Contexts Overview](https://github.com/AgusDropOut/cosmos/wiki/Visual-Effects-&-Contexts-Overview)
 
 ### 2. Implementation (The `cosmos-api` Repository)
 Once your metadata is generated, you need to bring it into the game. This section is for Java developers looking to integrate Cosmos rendering into custom entities, projectiles, or weapons. You will use our fluent API on Forge (and eventually NeoForge and Fabric) to link your exported metadata to your game objects with minimal code.
